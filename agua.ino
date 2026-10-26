@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <WebServer.h>
 
-const char* ssid = "IZZI-5493";          // Cambia por tu red WiFi
-const char* password = "7Q2O3SEAGMPA";   // Cambia por tu contraseña
+const char* ssid = "TU_RED_WIFI";        // Cambia por tu red WiFi
+const char* password = "TU_CONTRASENA";  // Cambia por tu contraseña
 
 WebServer server(80);
 
